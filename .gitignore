@@ -1,0 +1,56 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# capturas locales de ingest (no subir a git)
+/tmp
+
+# generated native folders
+/ios
+/android
+
+# builds locales y basura de inspección (el código se clona; esto se vuelve a generar)
+*.aab
+*.apk
+.aab-inspect-tmp/
+.expo-tmp-export/
+local_schema_dump.sql
+schema_dump.sql
+google-services.json
+.cursor/
+/Desde-el-Lunes-07-de-Septiembre-hasta-el-Domingo13-Septiembre-2026.pdf
